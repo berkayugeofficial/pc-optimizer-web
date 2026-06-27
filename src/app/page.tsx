@@ -125,7 +125,7 @@ export default function Home() {
                 <li className="disabled"><i>×</i> E-Spor Oyun Profilleri (Kilitli)</li>
                 <li className="disabled"><i>×</i> Derin Kayıt Defteri Enjeksiyonu (Kilitli)</li>
               </ul>
-              <button onClick={() => window.open("https://www.mediafire.com/file/bgj3orwb3rxy3er/PC_Optimizer_Pro.zip/file", "_blank")} className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
+              <button onClick={() => window.open("https://www.mediafire.com/file/madmcsvrxt9cwqb/PC_Optimizer_Pro.zip/file", "_blank")} className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
             </div>
             
             <div className="price-card pro">
