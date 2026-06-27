@@ -4,6 +4,8 @@ import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import AuthModal from './AuthModal';
 
+import Link from 'next/link';
+
 export default function Navbar() {
   const { user, userData, logout } = useAuth();
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
@@ -11,7 +13,11 @@ export default function Navbar() {
   return (
     <>
       <nav className="navbar container">
-        <div className="logo"><span className="text-neon-green">PC</span> Optimizer <span className="text-neon-red">PRO</span></div>
+        <Link href="/" style={{ textDecoration: 'none', cursor: 'pointer' }}>
+          <div className="logo" style={{ transition: 'transform 0.2s', display: 'inline-block' }} onMouseOver={(e) => e.currentTarget.style.transform = 'scale(1.05)'} onMouseOut={(e) => e.currentTarget.style.transform = 'scale(1)'}>
+            <span className="text-neon-green">PC</span> Optimizer <span className="text-neon-red">PRO</span>
+          </div>
+        </Link>
         <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
           <a href="#features">Özellikler</a>
           <a href="#pricing">Fiyatlandırma</a>

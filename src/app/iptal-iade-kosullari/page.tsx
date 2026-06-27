@@ -13,7 +13,7 @@ export default function IptalIade() {
           <p>Yazılımın tamamen çalışmaması, hatalı lisans kodu teslim edilmesi veya sistemsel bir hata nedeniyle hizmetin hiç alınamaması durumlarında, durumu teknik destek ekibimize iletebilirsiniz. İncelemeler sonucunda sorun bizden kaynaklıysa iade işlemi sağlanabilir.</p>
           <br/>
           <h3 style={{ color: '#fff', marginTop: '20px', marginBottom: '10px' }}>3. Abonelik veya Lisans İptali</h3>
-          <p>Ömür boyu (Lifetime) lisans satın alımlarında süre sınırı yoktur ve iptal edilemez. Sınıreli süreli lisanslarda, mevcut sürenin sonuna kadar hizmet kullanılır ve istenildiği zaman yenileme işlemi durdurulabilir.</p>
+          <p>Ömür boyu (Lifetime) lisans satın alımlarında süre sınırı yoktur ve iptal edilemez. Sınırlı süreli lisanslarda, mevcut sürenin sonuna kadar hizmet kullanılır ve istenildiği zaman yenileme işlemi durdurulabilir.</p>
         </div>
       </div>
     </div>
