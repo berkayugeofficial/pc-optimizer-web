@@ -123,7 +123,7 @@ export default function Home() {
                 <li className="disabled"><i>×</i> Oyun Profilleri (Kilitli)</li>
                 <li className="disabled"><i>×</i> Kayıt Defteri Enjeksiyonu (Kilitli)</li>
               </ul>
-              <button className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
+              <button onClick={() => alert("PC Optimizer PRO ücretsiz sürüm indirmesi yakında aktif edilecektir.")} className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
             </div>
             
             <div className="price-card pro">
