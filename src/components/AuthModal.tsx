@@ -23,6 +23,8 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
   const [isLogin, setIsLogin] = useState(true);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const [success, setSuccess] = useState('');
+  const [isForgotPassword, setIsForgotPassword] = useState(false);
 
   // Form State
   const [email, setEmail] = useState('');
@@ -76,6 +78,20 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
     e.preventDefault();
     setLoading(true);
     setError('');
+    setSuccess('');
+
+    if (isForgotPassword) {
+      const { error: resetError } = await supabase.auth.resetPasswordForEmail(email, {
+        redirectTo: window.location.origin + '/reset-password',
+      });
+      if (resetError) {
+        setError(resetError.message);
+      } else {
+        setSuccess('Şifre sıfırlama bağlantısı e-postanıza gönderildi. Lütfen gelen kutunuzu kontrol edin.');
+      }
+      setLoading(false);
+      return;
+    }
 
     if (isLogin) {
       const { error } = await supabase.auth.signInWithPassword({
@@ -160,10 +176,11 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
         <button onClick={onClose} style={{ position: 'absolute', top: '15px', right: '20px', background: 'transparent', border: 'none', color: '#fff', fontSize: '1.5rem', cursor: 'pointer' }}>×</button>
         
         <h2 style={{ textAlign: 'center', marginBottom: '20px', marginTop: '10px', fontFamily: 'Outfit, sans-serif' }}>
-          {isLogin ? 'Giriş Yap' : 'Kayıt Ol'}
+          {isForgotPassword ? 'Şifremi Unuttum' : (isLogin ? 'Giriş Yap' : 'Kayıt Ol')}
         </h2>
 
         {error && <div style={{ background: '#ff224422', border: '1px solid #ff2244', color: '#ff2244', padding: '10px', borderRadius: '6px', marginBottom: '15px', fontSize: '0.9rem' }}>{error}</div>}
+        {success && <div style={{ background: '#00ff8822', border: '1px solid #00ff88', color: '#00ff88', padding: '10px', borderRadius: '6px', marginBottom: '15px', fontSize: '0.9rem' }}>{success}</div>}
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
           {!isLogin && (
@@ -239,6 +256,7 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
             )}
           </div>
 
+          {!isForgotPassword && (
           <div style={{ position: 'relative' }}>
             <input 
               required 
@@ -249,9 +267,16 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
               style={{...inputStyle, width: '100%', paddingRight: '40px'}} 
             />
             <EyeIcon show={showPassword} toggle={() => setShowPassword(!showPassword)} />
+            
+            {isLogin && !isForgotPassword && (
+              <div style={{ textAlign: 'right', marginTop: '8px' }}>
+                <span onClick={() => { setIsForgotPassword(true); setError(''); setSuccess(''); }} style={{ color: '#8a8a9a', fontSize: '0.85rem', cursor: 'pointer', textDecoration: 'underline' }}>Şifremi Unuttum?</span>
+              </div>
+            )}
           </div>
+          )}
 
-          {!isLogin && (
+          {!isLogin && !isForgotPassword && (
             <>
               {/* Password Constraints Tracker */}
               <div style={{ fontSize: '0.8rem', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '5px', padding: '0 5px' }}>
@@ -282,19 +307,25 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
           )}
 
           <button type="submit" disabled={loading} className="btn btn-primary" style={{ width: '100%', marginTop: '10px' }}>
-            {loading ? 'Lütfen bekleyin...' : (isLogin ? 'Giriş Yap' : 'Kayıt Ol')}
+            {loading ? 'Lütfen bekleyin...' : (isForgotPassword ? 'Sıfırlama Linki Gönder' : (isLogin ? 'Giriş Yap' : 'Kayıt Ol'))}
           </button>
         </form>
 
         <p style={{ textAlign: 'center', marginTop: '20px', fontSize: '0.9rem', color: '#8a8a9a' }}>
-          {isLogin ? "Hesabınız yok mu? " : "Zaten üye misiniz? "}
+          {isForgotPassword ? "Şifrenizi hatırladınız mı? " : (isLogin ? "Hesabınız yok mu? " : "Zaten üye misiniz? ")}
           <span onClick={() => {
-            setIsLogin(!isLogin);
+            if (isForgotPassword) {
+              setIsForgotPassword(false);
+              setIsLogin(true);
+            } else {
+              setIsLogin(!isLogin);
+            }
             setError('');
+            setSuccess('');
             setPassword('');
             setConfirmPassword('');
           }} style={{ color: '#00ff88', cursor: 'pointer', textDecoration: 'underline' }}>
-            {isLogin ? 'Kayıt Ol' : 'Giriş Yap'}
+            {isForgotPassword ? 'Giriş Yap' : (isLogin ? 'Kayıt Ol' : 'Giriş Yap')}
           </span>
         </p>
       </div>
