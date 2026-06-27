@@ -117,11 +117,13 @@ export default function Home() {
               <h3 className="price-title">Standart (Ücretsiz)</h3>
               <div className="price-amount">0₺</div>
               <ul className="feature-list">
-                <li><i>✓</i> RAM Temizleyici</li>
-                <li><i>✓</i> Ping Göstergesi</li>
-                <li><i>✓</i> Modern Arayüz</li>
-                <li className="disabled"><i>×</i> Oyun Profilleri (Kilitli)</li>
-                <li className="disabled"><i>×</i> Kayıt Defteri Enjeksiyonu (Kilitli)</li>
+                <li><i>✓</i> Otomatik RAM Temizleyici</li>
+                <li><i>✓</i> Oyun Sunucuları Ping Testi</li>
+                <li><i>✓</i> Geçici Dosya & Prefetch Temizliği</li>
+                <li><i>✓</i> Windows Otomatik Onarım & Debloater</li>
+                <li><i>✓</i> Arka Plan Uygulama Engeli</li>
+                <li className="disabled"><i>×</i> E-Spor Oyun Profilleri (Kilitli)</li>
+                <li className="disabled"><i>×</i> Derin Kayıt Defteri Enjeksiyonu (Kilitli)</li>
               </ul>
               <button onClick={() => window.open("https://www.mediafire.com/file/l8osfmqbpo6hpa5/PC_Optimizer_Pro.zip/file", "_blank")} className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
             </div>
@@ -130,11 +132,12 @@ export default function Home() {
               <h3 className="price-title">PRO (Ömür Boyu)</h3>
               <div className="price-amount">249₺ <span>/ Tek Sefer</span></div>
               <ul className="feature-list">
-                <li><i>✓</i> RAM Temizleyici & Ping Göstergesi</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Auto-Config Oyun Profilleri</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> CPU High Priority Kilidi</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Timer Resolution 0.5ms</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Ağ Optimizasyonları (Sıfır Gecikme)</li>
+                <li><i>✓</i> Ücretsiz Sürümdeki Tüm Özellikler</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Valorant, CS2, Fortnite Esport Modu</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> HPET & Core Parking Kapatma</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> MSI Mode (GPU) & Raw Mouse Input</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Düşük Gecikmeli Ağ ve Gaming DNS</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Timer Resolution (0.5ms Tepki Süresi)</li>
               </ul>
               <button 
                 className="btn btn-primary" 
