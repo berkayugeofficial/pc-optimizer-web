@@ -123,7 +123,7 @@ export default function Home() {
                 <li className="disabled"><i>×</i> Oyun Profilleri (Kilitli)</li>
                 <li className="disabled"><i>×</i> Kayıt Defteri Enjeksiyonu (Kilitli)</li>
               </ul>
-              <button onClick={() => window.open("https://www.mediafire.com/file/uwkgjrlgmr6il34/PC_Optimizer_Pro.zip/file", "_blank")} className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
+              <button onClick={() => window.open("https://www.mediafire.com/file/l8osfmqbpo6hpa5/PC_Optimizer_Pro.zip/file", "_blank")} className="btn btn-secondary" style={{width: '100%'}}>Hemen İndir</button>
             </div>
             
             <div className="price-card pro">
