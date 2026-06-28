@@ -152,6 +152,16 @@ export default function Home() {
             <h3>Tam Ekran & Görsellik</h3>
             <p>Tam Ekran iyileştirmelerini kapatır ve sistem efektlerini saf performans için optimize eder.</p>
           </div>
+          <div className="feature-card">
+            <div className="feature-icon">📂</div>
+            <h3>Akıllı Dosya Düzenleyici</h3>
+            <p>Masaüstü ve indirilenler klasörünüzü otomatik olarak düzenler, dosyaları türlerine göre arşivler.</p>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">📊</div>
+            <h3>Canlı Ping Tester</h3>
+            <p>Oyun sunucularındaki (Valorant, CS2 vb.) gecikmenizi canlı olarak ölçer ve raporlar.</p>
+          </div>
         </div>
       </section>
 
