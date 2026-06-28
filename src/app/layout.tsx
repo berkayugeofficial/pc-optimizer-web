@@ -8,6 +8,9 @@ import CookieBanner from '../components/CookieBanner'
 export const metadata: Metadata = {
   title: 'PC Optimizer PRO - Esport Edition',
   description: 'Sistem gecikmesini en aza indir, ağ ve işlemci performansını üst düzeye çıkar. Rekabet avantajı kazan.',
+  verification: {
+    google: 'ryRIQ9erivUnGokG6JA7K3WNNgsqx1PutHYqilouBb0',
+  },
 }
 
 export default function RootLayout({
