@@ -142,6 +142,11 @@ export default function Home() {
             <h3>Canlı Ping Tester</h3>
             <p>Oyun sunucularındaki (Valorant, CS2 vb.) gecikmenizi canlı olarak ölçer ve raporlar.</p>
           </div>
+          <div className="feature-card">
+            <div className="feature-icon">🧹</div>
+            <h3>Extreme Debloat (Derin Temizlik)</h3>
+            <p>3. parti OEM çöplerini, yazıcı servislerini ve kullanılmayan Windows mağaza uygulamalarını tamamen dondurarak RAM'inizi özgürleştirir.</p>
+          </div>
         </div>
       </section>
 
