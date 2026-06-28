@@ -30,16 +30,7 @@ export default function BlogIndex() {
                   border: '1px solid #333', 
                   borderRadius: '12px', 
                   padding: '30px', 
-                  transition: 'transform 0.2s, borderColor 0.2s',
                   cursor: 'pointer'
-                }}
-                onMouseOver={(e) => {
-                  e.currentTarget.style.transform = 'translateY(-5px)';
-                  e.currentTarget.style.borderColor = '#00ff88';
-                }}
-                onMouseOut={(e) => {
-                  e.currentTarget.style.transform = 'none';
-                  e.currentTarget.style.borderColor = '#333';
                 }}
               >
                 <div style={{ fontSize: '0.9rem', color: '#666', marginBottom: '10px' }}>
