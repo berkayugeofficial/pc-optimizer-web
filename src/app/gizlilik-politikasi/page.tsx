@@ -19,7 +19,7 @@ export default function PrivacyPolicy() {
         <p>Verileriniz, modern güvenlik protokolleri ve şifreleme yöntemleri ile sunucularımızda korunmaktadır.</p>
         <br/>
         <h3>5. İletişim</h3>
-        <p>Gizlilik politikamız ile ilgili soru ve görüşleriniz için bizimle iletisim@pcoptimizerpro.tr adresi üzerinden iletişime geçebilirsiniz.</p>
+        <p>Gizlilik politikamız ile ilgili soru ve görüşleriniz için bizimle destek.pcoptimizer@gmail.com adresi üzerinden iletişime geçebilirsiniz.</p>
       </div>
     </main>
   );

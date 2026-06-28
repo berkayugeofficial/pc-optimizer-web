@@ -9,7 +9,7 @@ export default function Contact() {
         
         <div style={{ background: '#11111a', padding: '30px', borderRadius: '12px', border: '1px solid #1c2233' }}>
           <h3 style={{ color: '#fff', marginBottom: '15px' }}>Destek E-Posta</h3>
-          <p style={{ fontSize: '1.2rem' }}><a href="mailto:iletisim@pcoptimizerpro.tr" style={{ color: '#00ff88', textDecoration: 'none' }}>iletisim@pcoptimizerpro.tr</a></p>
+          <p style={{ fontSize: '1.2rem' }}><a href="mailto:destek.pcoptimizer@gmail.com" style={{ color: '#00ff88', textDecoration: 'none' }}>destek.pcoptimizer@gmail.com</a></p>
           <p style={{ fontSize: '0.9rem', color: '#888', marginTop: '10px' }}>E-postalarınıza genellikle 24 saat içerisinde yanıt verilmektedir.</p>
         </div>
         
