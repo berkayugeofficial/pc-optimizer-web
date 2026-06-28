@@ -1,21 +1,24 @@
-export default function Iletisim() {
+export default function Contact() {
   return (
-    <div className="container" style={{ paddingTop: '100px', paddingBottom: '100px', minHeight: '80vh' }}>
-      <div style={{ backgroundColor: '#090b10', padding: '40px', borderRadius: '12px', border: '1px solid #1c2233' }}>
-        <h1 style={{ color: '#00ff66', marginBottom: '30px' }}>İletişim Bilgileri</h1>
-        <div style={{ color: '#ccc', lineHeight: '1.6' }}>
-          <p>Bizimle her türlü soru, öneri, teknik destek veya şikayetleriniz için aşağıdaki bilgilerden 7/24 iletişime geçebilirsiniz.</p>
-          <br/>
-          <div style={{ padding: '20px', backgroundColor: '#131722', borderRadius: '8px', border: '1px solid #1c2233' }}>
-            <h3 style={{ color: '#fff', marginBottom: '15px' }}>PC Optimizer PRO Destek Ekibi</h3>
-            <p><strong>E-Posta:</strong> destek@pcoptimizerpro.com</p>
-            <p><strong>Çalışma Saatleri:</strong> Pazartesi - Cuma / 09:00 - 18:00</p>
-            <p><strong>Vergi Numarası:</strong> (Firma Kurulumundan Sonra Eklenecektir)</p>
-          </div>
-          <br/>
-          <p style={{ fontSize: '14px', color: '#888' }}>Not: E-posta taleplerinize genellikle 24 saat içerisinde yanıt verilmektedir.</p>
+    <main className="container" style={{ padding: '100px 20px', minHeight: '80vh', maxWidth: '800px', margin: '0 auto' }}>
+      <h1 style={{ color: '#00ff88', marginBottom: '30px' }}>İletişim</h1>
+      
+      <div style={{ color: '#ccc', lineHeight: '1.8' }}>
+        <p>Bize her türlü soru, görüş ve teknik destek talebiniz için aşağıdaki kanallardan ulaşabilirsiniz.</p>
+        <br/>
+        
+        <div style={{ background: '#11111a', padding: '30px', borderRadius: '12px', border: '1px solid #1c2233' }}>
+          <h3 style={{ color: '#fff', marginBottom: '15px' }}>Destek E-Posta</h3>
+          <p style={{ fontSize: '1.2rem' }}><a href="mailto:iletisim@pcoptimizerpro.tr" style={{ color: '#00ff88', textDecoration: 'none' }}>iletisim@pcoptimizerpro.tr</a></p>
+          <p style={{ fontSize: '0.9rem', color: '#888', marginTop: '10px' }}>E-postalarınıza genellikle 24 saat içerisinde yanıt verilmektedir.</p>
+        </div>
+        
+        <br/>
+        <div style={{ background: '#11111a', padding: '30px', borderRadius: '12px', border: '1px solid #1c2233' }}>
+          <h3 style={{ color: '#fff', marginBottom: '15px' }}>Lisans Sorunları</h3>
+          <p>Eğer satın aldığınız lisansınız e-posta adresinize ulaşmadıysa, lütfen ödeme yaptığınız e-posta adresi üzerinden bizimle iletişime geçin. Sistemimizdeki kayıtlar kontrol edildikten sonra lisansınız manuel olarak teslim edilecektir.</p>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

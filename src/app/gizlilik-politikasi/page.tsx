@@ -1,26 +1,26 @@
-export default function GizlilikPolitikasi() {
+export default function PrivacyPolicy() {
   return (
-    <div className="container" style={{ paddingTop: '100px', paddingBottom: '100px', minHeight: '80vh' }}>
-      <div style={{ backgroundColor: '#090b10', padding: '40px', borderRadius: '12px', border: '1px solid #1c2233' }}>
-        <h1 style={{ color: '#00ff66', marginBottom: '30px' }}>Gizlilik Politikası</h1>
-        <div style={{ color: '#ccc', lineHeight: '1.6' }}>
-          <p><strong>Son Güncelleme:</strong> 27 Haziran 2026</p>
-          <br/>
-          <p>PC Optimizer PRO olarak kullanıcılarımızın gizliliğine ve kişisel verilerinin korunmasına büyük önem veriyoruz. Bu Gizlilik Politikası, web sitemizi ziyaret ettiğinizde ve hizmetlerimizi kullandığınızda bilgilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.</p>
-          <br/>
-          <h3 style={{ color: '#fff', marginTop: '20px', marginBottom: '10px' }}>1. Toplanan Veriler</h3>
-          <p>Hizmetlerimizi kullandığınızda, adınız, e-posta adresiniz, donanım kimliğiniz (Hardware ID) ve log kayıtları gibi veriler toplanabilir. Bu veriler yalnızca lisans doğrulama ve hizmet kalitesini artırma amacıyla kullanılır.</p>
-          <br/>
-          <h3 style={{ color: '#fff', marginTop: '20px', marginBottom: '10px' }}>2. Verilerin Kullanımı</h3>
-          <p>Toplanan bilgiler, ödemelerin işlenmesi, yazılım lisanslarının yönetimi, teknik destek sağlanması ve kullanıcı deneyiminin iyileştirilmesi için kullanılır. Kişisel verileriniz üçüncü şahıslarla paylaşılmaz veya satılmaz.</p>
-          <br/>
-          <h3 style={{ color: '#fff', marginTop: '20px', marginBottom: '10px' }}>3. Ödeme Güvenliği</h3>
-          <p>Kredi kartı ve ödeme işlemleriniz, BDDK onaylı PayTR / Iyzico gibi güvenli ödeme altyapıları üzerinden 256-bit SSL şifreleme ile gerçekleştirilir. Kredi kartı bilgileriniz sunucularımızda kesinlikle saklanmaz.</p>
-          <br/>
-          <h3 style={{ color: '#fff', marginTop: '20px', marginBottom: '10px' }}>4. İletişim</h3>
-          <p>Gizlilik politikamız hakkında sorularınız için bizimle iletişime geçebilirsiniz.</p>
-        </div>
+    <main className="container" style={{ padding: '100px 20px', minHeight: '80vh', maxWidth: '800px', margin: '0 auto' }}>
+      <h1 style={{ color: '#00ff88', marginBottom: '30px' }}>Gizlilik Politikası</h1>
+      
+      <div style={{ color: '#ccc', lineHeight: '1.8' }}>
+        <p>Son Güncelleme: 28 Haziran 2026</p>
+        <br/>
+        <h3>1. Toplanan Bilgiler</h3>
+        <p>PC Optimizer PRO olarak, hizmetlerimizi sunabilmek için bazı kişisel verilerinizi topluyoruz. Bu veriler e-posta adresiniz, cihaz bilgileriniz ve sitemizdeki hareketlerinizden oluşabilir.</p>
+        <br/>
+        <h3>2. Çerezler (Cookies)</h3>
+        <p>Web sitemiz, deneyiminizi iyileştirmek, trafik analizleri yapmak ve reklam (Google AdSense vb.) hizmetlerini optimize etmek için çerezleri kullanır. Üçüncü taraf sağlayıcılar (Google dâhil), kullanıcıların web sitemize veya diğer web sitelerine yaptıkları önceki ziyaretleri temel alan reklamlar yayınlamak için çerezleri kullanır.</p>
+        <br/>
+        <h3>3. Verilerin Kullanımı</h3>
+        <p>Topladığımız veriler, hesap yönetimi, müşteri desteği sağlamak ve hizmetlerimizi geliştirmek için kullanılır. Kişisel verileriniz hiçbir koşulda üçüncü şahıslara satılamaz.</p>
+        <br/>
+        <h3>4. Güvenlik</h3>
+        <p>Verileriniz, modern güvenlik protokolleri ve şifreleme yöntemleri ile sunucularımızda korunmaktadır.</p>
+        <br/>
+        <h3>5. İletişim</h3>
+        <p>Gizlilik politikamız ile ilgili soru ve görüşleriniz için bizimle iletisim@pcoptimizerpro.tr adresi üzerinden iletişime geçebilirsiniz.</p>
       </div>
-    </div>
+    </main>
   );
 }

@@ -216,11 +216,55 @@ export default function Home() {
       </section>
 
       {/* Lightbox Modal */}
-      {lightboxImg && (
-        <div className="lightbox-overlay" onClick={() => setLightboxImg(null)}>
-          <img src={lightboxImg} alt="Enlarged UI" className="lightbox-img" />
-        </div>
-      )}
+      {lightboxImg && (() => {
+        const isProImage = proImages.includes(lightboxImg);
+        const currentIndex = proImages.indexOf(lightboxImg);
+
+        const goNextLightbox = (e: React.MouseEvent) => {
+          e.stopPropagation();
+          if (isProImage) {
+            setLightboxImg(proImages[(currentIndex + 1) % proImages.length]);
+          }
+        };
+
+        const goPrevLightbox = (e: React.MouseEvent) => {
+          e.stopPropagation();
+          if (isProImage) {
+            setLightboxImg(proImages[(currentIndex - 1 + proImages.length) % proImages.length]);
+          }
+        };
+
+        return (
+          <div className="lightbox-overlay" onClick={() => setLightboxImg(null)}>
+            {isProImage && (
+              <button 
+                onClick={goPrevLightbox}
+                style={{ position: 'absolute', left: '30px', background: 'rgba(0,0,0,0.8)', color: '#00ff88', border: '2px solid #00ff88', borderRadius: '50%', width: '60px', height: '60px', fontSize: '28px', cursor: 'pointer', zIndex: 10000, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+              >
+                &#8592;
+              </button>
+            )}
+            
+            <img src={lightboxImg} alt="Enlarged UI" className="lightbox-img" onClick={(e) => e.stopPropagation()} />
+            
+            {isProImage && (
+              <button 
+                onClick={goNextLightbox}
+                style={{ position: 'absolute', right: '30px', background: 'rgba(0,0,0,0.8)', color: '#00ff88', border: '2px solid #00ff88', borderRadius: '50%', width: '60px', height: '60px', fontSize: '28px', cursor: 'pointer', zIndex: 10000, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+              >
+                &#8594;
+              </button>
+            )}
+
+            <button 
+              onClick={() => setLightboxImg(null)}
+              style={{ position: 'absolute', top: '30px', right: '30px', background: 'transparent', color: '#fff', border: 'none', fontSize: '40px', cursor: 'pointer', zIndex: 10000 }}
+            >
+              &times;
+            </button>
+          </div>
+        );
+      })()}
 
       {/* Auth Modal */}
       <AuthModal isOpen={isAuthModalOpen} onClose={() => setIsAuthModalOpen(false)} />
