@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import AuthModal from '../components/AuthModal';
+import Reviews from '../components/Reviews';
 
 export default function Home() {
   const [loading, setLoading] = useState(false);
@@ -107,6 +108,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Reviews */}
+      <Reviews />
 
       {/* Pricing */}
       <section id="pricing" className="pricing">

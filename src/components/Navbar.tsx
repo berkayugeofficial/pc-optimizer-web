@@ -19,8 +19,10 @@ export default function Navbar() {
           </div>
         </Link>
         <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
-          <a href="#features">Özellikler</a>
-          <a href="#pricing">Fiyatlandırma</a>
+          <a href="/#features">Özellikler</a>
+          <a href="/#pricing">Fiyatlandırma</a>
+          <a href="/#reviews">Yorumlar</a>
+          <Link href="/blog" style={{ color: '#fff', textDecoration: 'none' }}>Blog</Link>
           
           {user ? (
             <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
