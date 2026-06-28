@@ -122,6 +122,7 @@ export default function Home() {
                 <li><i>✓</i> Windows Otomatik Onarım & Debloater</li>
                 <li><i>✓</i> Arka Plan Uygulama Engeli</li>
                 <li className="disabled"><i>×</i> Oyun Sunucuları Ping Testi (Kilitli)</li>
+                <li className="disabled"><i>×</i> Akıllı Masaüstü Düzenleyici (Kilitli)</li>
                 <li className="disabled"><i>×</i> E-Spor Oyun Profilleri (Kilitli)</li>
                 <li className="disabled"><i>×</i> Derin Kayıt Defteri Enjeksiyonu (Kilitli)</li>
               </ul>
@@ -133,6 +134,7 @@ export default function Home() {
               <div className="price-amount">249₺ <span>/ Tek Sefer</span></div>
               <ul className="feature-list">
                 <li><i>✓</i> Ücretsiz Sürümdeki Tüm Özellikler</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Seçmeli Akıllı Masaüstü Düzenleyici</li>
                 <li><i style={{color: '#ff2244'}}>✓</i> Oyun Sunucuları Ping Testi</li>
                 <li><i style={{color: '#ff2244'}}>✓</i> Valorant, CS2, Fortnite Esport Modu</li>
                 <li><i style={{color: '#ff2244'}}>✓</i> HPET & Core Parking Kapatma</li>
