@@ -20,27 +20,7 @@ export default function Home() {
   const { user } = useAuth();
 
   const handleCheckout = async () => {
-    if (!user) {
-      setIsAuthModalOpen(true);
-      return;
-    }
-
-    setLoading(true);
-    try {
-      const res = await fetch('/api/checkout', {
-        method: 'POST',
-      });
-      const data = await res.json();
-      if (data.url) {
-        // Iyzico/PayTR sayfasına veya ödeme formuna yönlendir
-        window.location.href = data.url;
-      } else {
-        alert("Ödeme başlatılamadı: " + (data.error || "Bilinmeyen hata"));
-      }
-    } catch (e) {
-      alert("Ağ hatası.");
-    }
-    setLoading(false);
+    alert("Ödeme altyapımız (PayTR) onay sürecindedir. Çok yakında hizmetinizdeyiz! İlginiz için teşekkürler.");
   };
 
   return (
