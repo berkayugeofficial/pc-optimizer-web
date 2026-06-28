@@ -52,5 +52,92 @@ Windows, ağ paketlerini biriktirip toplu göndermek için Nagle adında bir alg
 
 > **PC Optimizer PRO** ile tüm bu ağ ayarlarını, Nagle algoritmasını ve Gaming DNS atamalarını tek tıklamayla otomatik olarak sisteminize entegre edebilirsiniz!
     `
+  },
+  {
+    slug: 'valorant-fps-arttirma-2026-2025',
+    title: 'Valorant FPS Arttırma 2026 - 2025: Kasmaya Kesin Çözüm',
+    date: '2026-06-28',
+    excerpt: 'Valorant oynarken FPS düşüşü mü yaşıyorsunuz? 2025 ve 2026 yılının en güncel Valorant FPS arttırma taktikleriyle akıcı bir oyun deneyimi yaşayın.',
+    content: `
+# Valorant FPS Arttırma 2025 - 2026 (Güncel ve Kesin Çözüm)
+
+Valorant, Riot Games'in rekabetçi yapısıyla öne çıkan ve milisaniyelerin bile önemli olduğu bir oyundur. Sisteminiz ne kadar iyi olursa olsun, doğru ayarları yapmazsanız **Valorant FPS drop (anlık takılma)** sorunu yaşayabilirsiniz. İşte hem **2025** hem de **2026** yılı güncellemeleriyle uyumlu Valorant FPS arttırma yöntemleri:
+
+## 1. Valorant İçi Grafik Ayarları (Esport Optimizasyonu)
+Valorant'ta "Görsel Netlik" ayarı dışındaki tüm ayarları Düşük (Low) seviyeye çekmeniz e-spor standartlarında en iyi performansı almanızı sağlar:
+- Çok İzlekli Görselleştirme (Multithreaded Rendering): **Açık**
+- Materyal / Doku / Ayrıntı / Arayüz Kalitesi: **Düşük**
+- VSync (Dikey Eşitleme): **Kapalı**
+- Kenar Yumuşatma: **Hiçbiri**
+
+## 2. Windows Oyun Modunu Kapatın
+Eski sistemlerde Windows Oyun Modu performansı artırsa da, 2025 ve 2026 yıllarındaki Windows 11 güncellemelerinde bazı donanımlarda takılmalara yol açabiliyor. Ayarlar > Oyun > Oyun Modu yolunu izleyerek kapatıp test etmenizi öneririz.
+
+## 3. Tam Ekran İyileştirmelerini Devre Dışı Bırakın
+- Valorant'ın kurulu olduğu klasöre gidin.
+- \`VALORANT-Win64-Shipping.exe\` dosyasına sağ tıklayıp "Özellikler" deyin.
+- Uyumluluk sekmesinden **"Tam ekran iyileştirmelerini devre dışı bırak"** seçeneğini işaretleyin.
+
+## 4. Arka Plan Hizmetlerini Durdurun
+Valorant işlemci (CPU) ağırlıklı bir oyundur. Arkada Discord, Chrome veya Spotify çalışması FPS'inizi ciddi şekilde düşürebilir.
+
+> 🔥 **En Hızlı Çözüm:** Tüm bu ayarları manuel yapmak, GameUserSettings.ini dosyasıyla saatlerce uğraşmak yerine **PC Optimizer PRO** uygulamasını indirebilirsiniz. İçerisindeki "Valorant Aşırı Akıcılık Modu" profili ile tek tıkla tüm sistemi Valorant için optimize eder ve FPS'inizi %30'a kadar artırır!
+    `
+  },
+  {
+    slug: 'lol-fps-arttirma-2025-2026',
+    title: 'LoL FPS Arttırma (2025 - 2026) | League of Legends Kasmaya Çözüm',
+    date: '2026-06-28',
+    excerpt: 'League of Legends (LoL) takım savaşlarında FPS mi düşüyor? 2025 ve 2026 yıllarına özel LoL FPS arttırma rehberi ile drop sorununu kökten çözün.',
+    content: `
+# League of Legends (LoL) FPS Arttırma 2025 & 2026
+
+League of Legends, yıllar içinde sürekli görsel güncellemeler alan bir oyundur. Eskiden rahatça oynadığınız bilgisayarınız **2025 veya 2026** yılında takım savaşlarında FPS düşüşü (drop) yaşatıyor olabilir. Bu rehberimizde **LoL fps arttırma** yöntemlerine değineceğiz.
+
+## 1. Eski OpenGL Modunu Deneyin
+Eğer ekran kartınız eskiyse, oyunun yapılandırma dosyasına (game.cfg) küçük bir kod ekleyerek grafik motorunu değiştirebilirsiniz. Bu, bazı sistemlerde FPS'i ikiye katlayabilmektedir.
+
+## 2. Oyun İçi Görüntü Ayarlarını Optimize Edin
+- Çözünürlük: Monitörünüzün desteklediği en uygun çözünürlük
+- Karakter Kalitesi: Orta
+- Çevre / Efekt Kalitesi: Çok Düşük
+- Gölgeler: Kapalı (Gölgeler LoL'de en çok CPU tüketen özelliktir)
+- Karakter Ana Hatları: Kapalı
+
+## 3. İstemci (Client) Ayarlarını Düzenleyin
+LoL istemcisi arka planda çok fazla RAM harcar.
+- İstemci ayarlarından (Sağ üstteki çark) **"Oyun sırasında İstemciyi tasarruf modunda çalıştır"** seçeneğini işaretleyin.
+- Bu sayede oyuna girdiğinizde arka planda RAM tüketen menü sistemi kapanır.
+
+## 4. HPET (High Precision Event Timer) Kapatma
+Mikro takılmaların (stuttering) ve fare gecikmesinin bir numaralı düşmanı HPET sistemidir. Sistem BIOS'undan veya Windows üzerinden HPET kapatmak LoL'de tepkime süresini çok azaltır.
+
+> ⚡ **Otomatik Çözüm:** HPET kapatmak, CPU önceliğini LoL'e vermek ve LoL grafiklerini e-spor moduna geçirmek için **PC Optimizer PRO** uygulamasında bulunan "League of Legends Akıcılık" profilini aktif etmeniz yeterlidir. Saniyeler içinde en yüksek FPS'e ulaşırsınız!
+    `
+  },
+  {
+    slug: 'cs2-fps-arttirma-ve-ping-dusurme',
+    title: 'CS2 FPS Arttırma ve Ping Düşürme Yolları (2026)',
+    date: '2026-06-28',
+    excerpt: 'Counter-Strike 2 (CS2) oynarken FPS düşük mü? CS:GO sonrası CS2 için en iyi FPS arttırma ve ping düşürme taktiklerini sizin için derledik.',
+    content: `
+# CS2 FPS Arttırma ve Ping Düşürme 2026
+
+CS:GO'nun yerini alan CS2 (Counter-Strike 2), yeni Source 2 motoruyla beraber grafik kalitesini artırdı ancak bu durum eski bilgisayarlarda FPS düşüşlerine yol açtı. **CS2 FPS arttırma 2025 ve 2026** için uygulamanız gereken en kritik adımlar şunlardır:
+
+## 1. FSR (FidelityFX Super Resolution) Kullanımı
+Eğer ekran kartınız zayıfsa, oyun içi ayarlardan AMD FSR özelliğini "Performans" veya "Dengeli" moduna alın. Görüntü çok hafif çamurlaşsa da FPS'iniz inanılmaz derecede artacaktır.
+
+## 2. MSAA ve Global Shadow Quality (Gölge Kalitesi)
+CS2'de gölgeler rakipleri görmek için önemlidir ancak "Global Shadow Quality" ayarını "High" yerine "Medium" veya "Low" yapmak size çok fazla FPS kazandırır. MSAA (Kenar yumuşatma) ayarını ise en fazla 2x veya 4x yapın, 8x çok fazla performans harcar.
+
+## 3. NVIDIA Reflex Low Latency (Düşük Gecikme)
+Eğer NVIDIA ekran kartınız varsa, ayarlardan NVIDIA Reflex özelliğini kesinlikle **"Enabled + Boost" (Açık + Takviye)** konumuna getirin. Bu, bilgisayarın parçaları arasındaki input lag (girdi gecikmesini) sıfıra indirir.
+
+## 4. Core Parking (Çekirdek Uyutma) Kapatma
+Windows, güç tasarrufu için işlemcinizin bazı çekirdeklerini "uyku" moduna alır. Ancak CS2 oynarken tüm çekirdeklerin aktif olması gerekir.
+
+> 🚀 **Profesyonel Oyuncu Ayarları:** CS2'nin tüm ince ayarlarını tek tek aramak yerine, **PC Optimizer PRO** kullanarak Core Parking kapatma, MSI Mode aktifleştirme ve özel CS2 oyun içi konfigürasyonlarını sadece tek tıkla uygulayabilirsiniz!
+    `
   }
 ];
