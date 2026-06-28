@@ -9,6 +9,14 @@ export default function Home() {
   const [loading, setLoading] = useState(false);
   const [lightboxImg, setLightboxImg] = useState<string | null>(null);
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
+  
+  // Carousel for PRO Images
+  const proImages = ['/2.jpg', '/pro-2.jpg', '/pro-3.jpg', '/pro-4.jpg'];
+  const [currentProImageIndex, setCurrentProImageIndex] = useState(0);
+
+  const nextProImage = () => setCurrentProImageIndex((prev) => (prev + 1) % proImages.length);
+  const prevProImage = () => setCurrentProImageIndex((prev) => (prev - 1 + proImages.length) % proImages.length);
+
   const { user } = useAuth();
 
   const handleCheckout = async () => {
@@ -55,9 +63,47 @@ export default function Home() {
             <h3 style={{ marginBottom: '15px', color: '#ffb700' }}>Ücretsiz (Standart) Sürüm</h3>
             <img src="/1.jpg" alt="Free Version UI" className="showcase-img-free" onClick={() => setLightboxImg('/1.jpg')} style={{ width: '100%', borderRadius: '12px', border: '1px solid #1c2233', boxShadow: '0 10px 30px rgba(0,0,0,0.5)' }} />
           </div>
-          <div style={{ flex: '1', minWidth: '300px', maxWidth: '500px' }}>
+          <div style={{ flex: '1', minWidth: '300px', maxWidth: '500px', position: 'relative' }}>
             <h3 style={{ marginBottom: '15px', color: '#00ff88' }}>VIP (PRO) Sürüm</h3>
-            <img src="/2.jpg" alt="VIP Version UI" className="showcase-img-pro" onClick={() => setLightboxImg('/2.jpg')} style={{ width: '100%', borderRadius: '12px', border: '1px solid #00ff88', boxShadow: '0 0 30px rgba(0,255,136,0.2)' }} />
+            <div style={{ position: 'relative' }}>
+              <img 
+                src={proImages[currentProImageIndex]} 
+                alt={`VIP Version UI ${currentProImageIndex + 1}`} 
+                className="showcase-img-pro" 
+                onClick={() => setLightboxImg(proImages[currentProImageIndex])} 
+                style={{ width: '100%', borderRadius: '12px', border: '1px solid #00ff88', boxShadow: '0 0 30px rgba(0,255,136,0.2)', cursor: 'pointer', transition: 'all 0.3s' }} 
+              />
+              <button 
+                onClick={prevProImage}
+                style={{ position: 'absolute', top: '50%', left: '10px', transform: 'translateY(-50%)', background: 'rgba(0,0,0,0.8)', color: '#00ff88', border: '1px solid #00ff88', borderRadius: '50%', width: '40px', height: '40px', fontSize: '20px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2 }}
+              >
+                &#8592;
+              </button>
+              <button 
+                onClick={nextProImage}
+                style={{ position: 'absolute', top: '50%', right: '10px', transform: 'translateY(-50%)', background: 'rgba(0,0,0,0.8)', color: '#00ff88', border: '1px solid #00ff88', borderRadius: '50%', width: '40px', height: '40px', fontSize: '20px', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2 }}
+              >
+                &#8594;
+              </button>
+            </div>
+            {/* Carousel Göstergeleri (Noktalar) */}
+            <div style={{ display: 'flex', justifyContent: 'center', gap: '8px', marginTop: '15px' }}>
+              {proImages.map((_, idx) => (
+                <div 
+                  key={idx} 
+                  onClick={() => setCurrentProImageIndex(idx)}
+                  style={{ 
+                    width: '12px', 
+                    height: '12px', 
+                    borderRadius: '50%', 
+                    background: idx === currentProImageIndex ? '#00ff88' : '#333', 
+                    cursor: 'pointer', 
+                    transition: 'background 0.3s',
+                    boxShadow: idx === currentProImageIndex ? '0 0 10px rgba(0,255,136,0.5)' : 'none'
+                  }}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </section>
