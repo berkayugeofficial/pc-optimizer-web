@@ -27,7 +27,7 @@ export default function Navbar() {
           
           {user ? (
             <div 
-              style={{ position: 'relative' }}
+              style={{ position: 'relative', paddingBottom: '15px', marginBottom: '-15px' }}
               onMouseEnter={() => setIsDropdownOpen(true)}
               onMouseLeave={() => setIsDropdownOpen(false)}
             >
@@ -42,7 +42,7 @@ export default function Navbar() {
               </div>
               
               {isDropdownOpen && (
-                <div style={{ position: 'absolute', top: '100%', right: '0', marginTop: '10px', background: '#11111a', border: '1px solid #1c2233', borderRadius: '8px', width: '200px', boxShadow: '0 10px 30px rgba(0,0,0,0.8)', zIndex: 100, overflow: 'hidden' }}>
+                <div style={{ position: 'absolute', top: '100%', right: '0', background: '#11111a', border: '1px solid #1c2233', borderRadius: '8px', width: '200px', boxShadow: '0 10px 30px rgba(0,0,0,0.8)', zIndex: 100, overflow: 'hidden' }}>
                   <Link href="/hesabim" style={{ display: 'block', padding: '12px 20px', color: '#ccc', textDecoration: 'none', borderBottom: '1px solid #1c2233', transition: 'background 0.2s' }} onMouseOver={(e) => e.currentTarget.style.background = '#1c2233'} onMouseOut={(e) => e.currentTarget.style.background = 'transparent'}>
                     👤 Hesabım
                   </Link>
