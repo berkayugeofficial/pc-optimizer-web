@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { blogPosts } from './blog/page' // Blog yazılarını çekmek için (eğer dışa aktarılmışsa, yoksa statik url'ler ekleriz)
+import { blogPosts } from '../data/blogPosts'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://pcoptimizerpro.tr';
