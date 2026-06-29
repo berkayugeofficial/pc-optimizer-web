@@ -57,6 +57,7 @@ export async function POST(req: Request) {
       console.log("--- SHOPIER OSB DEBUG ---");
       console.log("API Key:", SHOPIER_API_KEY);
       console.log("API Secret Masked:", SHOPIER_API_SECRET.slice(0, 4) + "..." + SHOPIER_API_SECRET.slice(-4));
+      console.log("Res data string:", body.res);
       console.log("Res data length:", body.res.length);
       console.log("Hash received:", body.hash);
       console.log("Hash expected:", expectedHash);
