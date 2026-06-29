@@ -54,6 +54,14 @@ export async function POST(req: Request) {
         .update(hashData)
         .digest('hex');
 
+      console.log("--- SHOPIER OSB DEBUG ---");
+      console.log("API Key:", SHOPIER_API_KEY);
+      console.log("API Secret Masked:", SHOPIER_API_SECRET.slice(0, 4) + "..." + SHOPIER_API_SECRET.slice(-4));
+      console.log("Res data length:", body.res.length);
+      console.log("Hash received:", body.hash);
+      console.log("Hash expected:", expectedHash);
+      console.log("-------------------------");
+
       if (body.hash === expectedHash) {
         isValid = true;
         // Decode res from base64
