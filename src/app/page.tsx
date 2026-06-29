@@ -19,8 +19,8 @@ export default function Home() {
 
   const { user } = useAuth();
 
-  const handleCheckout = async () => {
-    alert("Ödeme altyapımız (PayTR) onay sürecindedir. Çok yakında hizmetinizdeyiz! İlginiz için teşekkürler.");
+  const handleCheckout = () => {
+    window.open("https://www.shopier.com/pc_optimezer_pro/48519553", "_blank");
   };
 
   return (
@@ -193,7 +193,7 @@ export default function Home() {
                 onClick={handleCheckout}
                 disabled={loading}
               >
-                {loading ? 'Yönlendiriliyor...' : 'SATIN AL (PayTR / Iyzico)'}
+                {loading ? 'Yönlendiriliyor...' : 'SATIN AL (Shopier ile Güvenli Ödeme)'}
               </button>
             </div>
           </div>
