@@ -199,7 +199,7 @@ export async function POST(req: Request) {
             
             <h3 style="color: #00ff88; margin-top: 25px;">Kurulum ve Aktivasyon Adımları:</h3>
             <ol style="line-height: 1.6; padding-left: 20px; color: #ccc;">
-              <li>Programı indirmek için buraya tıklayın: <a href="https://pcoptimizerpro.tr/download/PCOptimizerPRO.zip" style="color: #00e5ff; text-decoration: none; font-weight: bold;">PCOptimizerPRO.zip</a></li>
+              <li>Programı indirmek için indirme merkezimize gidin: <a href="https://pcoptimizerpro.tr/indir" style="color: #00e5ff; text-decoration: none; font-weight: bold;">pcoptimizerpro.tr/indir</a></li>
               <li>ZIP dosyasını klasöre çıkartın ve kırmızı roket logolu <strong>PCOptimizer.exe</strong>'yi çalıştırın.</li>
               <li>Açılan ekranda yukarıdaki lisans anahtarınızı yapıştırarak <strong>"Aktif Et"</strong> butonuna basın.</li>
               <li>İşlem bittikten sonra <strong>"Oyun Profilleri"</strong> sekmesinden istediğiniz oyunu tek tıkla e-spor modunda başlatabilirsiniz.</li>
