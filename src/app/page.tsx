@@ -26,12 +26,14 @@ export default function Home() {
   return (
     <main>
       {/* Hero */}
-      <section className="hero container">
-        <h1>Sıfır Gecikme.<br/><span className="text-neon-green">Maksimum FPS.</span></h1>
-        <p>Bilgisayarınızın gizli potansiyelini ortaya çıkarın. E-sporcuların kullandığı derin Windows ve oyun optimizasyonları artık tek tık uzağınızda.</p>
-        <div className="hero-buttons">
-          <a href="#pricing" className="btn btn-primary">ÖMÜR BOYU LİSANS AL</a>
-          <a href="#features" className="btn btn-secondary">ÖZELLİKLERİ İNCELE</a>
+      <section className="hero">
+        <div className="container">
+          <h1>Sıfır Gecikme.<br/><span className="text-neon-green">Maksimum FPS.</span></h1>
+          <p>Bilgisayarınızın gizli potansiyelini ortaya çıkarın. E-sporcuların kullandığı derin Windows ve oyun optimizasyonları artık tek tık uzağınızda.</p>
+          <div className="hero-buttons">
+            <a href="#pricing" className="btn btn-primary">ÖMÜR BOYU LİSANS AL</a>
+            <a href="#features" className="btn btn-secondary">ÖZELLİKLERİ İNCELE</a>
+          </div>
         </div>
       </section>
       

@@ -106,9 +106,11 @@ a {
 
 /* Hero Section */
 .hero {
-  padding: 100px 0;
+  padding: 140px 0;
   text-align: center;
   position: relative;
+  background: linear-gradient(180deg, rgba(10, 10, 15, 0.7) 0%, rgba(10, 10, 15, 0.95) 100%), url('/banner.png') center/cover no-repeat;
+  border-bottom: 1px solid var(--border-color);
 }
 
 .hero h1 {
