@@ -12,6 +12,9 @@ const supabase = createClient(supabaseUrl, supabaseKey);
 const SHOPIER_API_KEY = process.env.SHOPIER_API_KEY || "";
 const SHOPIER_API_SECRET = process.env.SHOPIER_API_SECRET || "";
 
+// Admin User ID (Owner of unsold pre-generated keys)
+const ADMIN_USER_ID = process.env.ADMIN_USER_ID || "602c4953-9c23-4ed6-bf67-1aac5a772eff";
+
 // Gmail SMTP Email Credentials
 const EMAIL_USER = process.env.EMAIL_USER || "";
 const EMAIL_PASS = process.env.EMAIL_PASS || "";
@@ -104,11 +107,12 @@ export async function POST(req: Request) {
       return NextResponse.json({ status: "ignored_failed_status" });
     }
 
-    // 3. Select an unused license key from Supabase (status='active' and hardware_id is null)
+    // 3. Select an unused license key from Supabase (owned by admin, status='active' and hardware_id is null)
     const { data: licenseData, error: selectError } = await supabase
       .from('licenses')
       .select('*')
       .eq('status', 'active')
+      .eq('user_id', ADMIN_USER_ID)
       .is('hardware_id', null)
       .limit(1);
 
@@ -120,17 +124,16 @@ export async function POST(req: Request) {
     const selectedLicense = licenseData[0];
     const licenseKey = selectedLicense.license_key;
 
-    // 4. Link the license key to their website user account if they exist
+    // 4. Link the license key to their website user account if they exist, or set to null (guest)
     const { data: userData } = await supabase
       .from('users')
       .select('id')
       .eq('email', email)
       .single();
 
-    const updateData: any = {};
-    if (userData) {
-      updateData.user_id = userData.id;
-    }
+    const updateData = {
+      user_id: userData ? userData.id : null
+    };
 
     const { error: updateError } = await supabase
       .from('licenses')
