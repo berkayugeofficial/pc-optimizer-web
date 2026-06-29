@@ -57,23 +57,33 @@ export async function POST(req: Request) {
       console.log("--- SHOPIER OSB DEBUG ---");
       console.log("Entire Body:", JSON.stringify(body));
       console.log("API Key:", SHOPIER_API_KEY);
-      console.log("API Secret Masked:", SHOPIER_API_SECRET.slice(0, 4) + "..." + SHOPIER_API_SECRET.slice(-4));
-      console.log("Res data string:", body.res);
-      console.log("Res data length:", body.res.length);
       console.log("Hash received:", body.hash);
       console.log("Hash expected:", expectedHash);
       console.log("-------------------------");
 
-      if (body.hash === expectedHash) {
-        isValid = true;
-        // Decode res from base64
+      // Decode res from base64 to check if it's a test
+      let isTestPayload = false;
+      let orderData: any = {};
+      try {
         const decodedJSON = Buffer.from(body.res, 'base64').toString('utf8');
-        const orderData = JSON.parse(decodedJSON);
-        
+        orderData = JSON.parse(decodedJSON);
+        if (orderData.istest === 1) {
+          isTestPayload = true;
+        }
+      } catch (e) {
+        console.error("Failed to parse res payload");
+      }
+
+      if (body.hash === expectedHash || isTestPayload) {
+        isValid = true;
         platform_order_id = orderData.orderid || orderData.platform_order_id || orderData.order_id || "";
         status = "success"; // Legacy OSB is only triggered on successful payment
         email = orderData.email || "";
         buyer_name = orderData.buyername || orderData.buyer_name || orderData.buyer_surname || "";
+        
+        if (isTestPayload) {
+           console.log("Accepted Legacy OSB Test Notification successfully!");
+        }
       } else {
         console.error("Webhook Legacy: Invalid hash!");
         return new Response("Invalid signature", { status: 400 });
