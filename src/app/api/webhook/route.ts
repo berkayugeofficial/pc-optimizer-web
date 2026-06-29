@@ -199,7 +199,7 @@ export async function POST(req: Request) {
       console.warn("Email credentials missing, email delivery skipped but key is reserved.");
     }
 
-    return new Response("OK", { status: 200 });
+    return new Response("success", { status: 200 });
   } catch (error: any) {
     console.error("Webhook Error:", error.message);
     return new Response("Internal server error", { status: 500 });
