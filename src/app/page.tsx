@@ -90,6 +90,52 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Pricing */}
+      <section id="pricing" className="pricing">
+        <div className="container">
+          <h2 className="section-title">Hemen Başla</h2>
+          <div className="pricing-grid">
+            <div className="price-card">
+              <h3 className="price-title">Standart (Ücretsiz)</h3>
+              <div className="price-amount">0₺</div>
+              <ul className="feature-list">
+                <li><i>✓</i> Otomatik RAM Temizleyici</li>
+                <li><i>✓</i> Geçici Dosya & Prefetch Temizliği</li>
+                <li><i>✓</i> Windows Otomatik Onarım & Debloater</li>
+                <li><i>✓</i> Arka Plan Uygulama Engeli</li>
+                <li className="disabled"><i>×</i> Oyun Sunucuları Ping Testi (Kilitli)</li>
+                <li className="disabled"><i>×</i> Akıllı Masaüstü Düzenleyici (Kilitli)</li>
+                <li className="disabled"><i>×</i> E-Spor Oyun Profilleri (Kilitli)</li>
+                <li className="disabled"><i>×</i> Derin Kayıt Defteri Enjeksiyonu (Kilitli)</li>
+              </ul>
+            </div>
+            
+            <div className="price-card pro">
+              <h3 className="price-title">PRO (Ömür Boyu)</h3>
+              <div className="price-amount">249₺ <span>/ Tek Sefer</span></div>
+              <ul className="feature-list">
+                <li><i>✓</i> Ücretsiz Sürümdeki Tüm Özellikler</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Seçmeli Akıllı Masaüstü Düzenleyici</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Oyun Sunucuları Ping Testi</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Valorant, CS2, Fortnite Esport Modu</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> HPET & Core Parking Kapatma</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> MSI Mode (GPU) & Raw Mouse Input</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Düşük Gecikmeli Ağ ve Gaming DNS</li>
+                <li><i style={{color: '#ff2244'}}>✓</i> Timer Resolution (0.5ms Tepki Süresi)</li>
+              </ul>
+              <button 
+                className="btn btn-primary" 
+                style={{width: '100%'}} 
+                onClick={handleCheckout}
+                disabled={loading}
+              >
+                {loading ? 'Yönlendiriliyor...' : 'SATIN AL (Shopier ile Güvenli Ödeme)'}
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Features */}
       <section id="features" className="features container">
         <h2 className="section-title">Neden <span className="text-neon-red">PRO</span>?</h2>
@@ -154,52 +200,6 @@ export default function Home() {
 
       {/* Reviews */}
       <Reviews />
-
-      {/* Pricing */}
-      <section id="pricing" className="pricing">
-        <div className="container">
-          <h2 className="section-title">Hemen Başla</h2>
-          <div className="pricing-grid">
-            <div className="price-card">
-              <h3 className="price-title">Standart (Ücretsiz)</h3>
-              <div className="price-amount">0₺</div>
-              <ul className="feature-list">
-                <li><i>✓</i> Otomatik RAM Temizleyici</li>
-                <li><i>✓</i> Geçici Dosya & Prefetch Temizliği</li>
-                <li><i>✓</i> Windows Otomatik Onarım & Debloater</li>
-                <li><i>✓</i> Arka Plan Uygulama Engeli</li>
-                <li className="disabled"><i>×</i> Oyun Sunucuları Ping Testi (Kilitli)</li>
-                <li className="disabled"><i>×</i> Akıllı Masaüstü Düzenleyici (Kilitli)</li>
-                <li className="disabled"><i>×</i> E-Spor Oyun Profilleri (Kilitli)</li>
-                <li className="disabled"><i>×</i> Derin Kayıt Defteri Enjeksiyonu (Kilitli)</li>
-              </ul>
-            </div>
-            
-            <div className="price-card pro">
-              <h3 className="price-title">PRO (Ömür Boyu)</h3>
-              <div className="price-amount">249₺ <span>/ Tek Sefer</span></div>
-              <ul className="feature-list">
-                <li><i>✓</i> Ücretsiz Sürümdeki Tüm Özellikler</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Seçmeli Akıllı Masaüstü Düzenleyici</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Oyun Sunucuları Ping Testi</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Valorant, CS2, Fortnite Esport Modu</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> HPET & Core Parking Kapatma</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> MSI Mode (GPU) & Raw Mouse Input</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Düşük Gecikmeli Ağ ve Gaming DNS</li>
-                <li><i style={{color: '#ff2244'}}>✓</i> Timer Resolution (0.5ms Tepki Süresi)</li>
-              </ul>
-              <button 
-                className="btn btn-primary" 
-                style={{width: '100%'}} 
-                onClick={handleCheckout}
-                disabled={loading}
-              >
-                {loading ? 'Yönlendiriliyor...' : 'SATIN AL (Shopier ile Güvenli Ödeme)'}
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Lightbox Modal */}
       {lightboxImg && (() => {
