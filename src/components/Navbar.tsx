@@ -24,6 +24,7 @@ export default function Navbar() {
           <a href="/#pricing">Fiyatlandırma</a>
           <a href="/#reviews">Yorumlar</a>
           <Link href="/blog" style={{ color: '#fff', textDecoration: 'none' }}>Blog</Link>
+          <Link href="/indir" style={{ color: '#00ff88', textDecoration: 'none', fontWeight: 'bold' }}>İndir</Link>
           
           {user ? (
             <div 
