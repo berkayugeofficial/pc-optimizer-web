@@ -17,18 +17,35 @@ const EMAIL_PASS = process.env.EMAIL_PASS || "";
 
 export async function POST(req: Request) {
   try {
-    // Shopier sends POST request in application/x-www-form-urlencoded format
-    const formData = await req.formData();
-    
-    const platform_order_id = formData.get('platform_order_id') as string;
-    const status = formData.get('status') as string;
-    const total_order_value = formData.get('total_order_value') as string;
-    const random_nr = formData.get('random_nr') as string;
-    const signature = formData.get('signature') as string;
-    
-    // Customer Info
-    const email = formData.get('email') as string;
-    const buyer_name = formData.get('buyer_name') as string;
+    const contentType = req.headers.get("content-type") || "";
+    let platform_order_id = "";
+    let status = "";
+    let total_order_value = "";
+    let random_nr = "";
+    let signature = "";
+    let email = "";
+    let buyer_name = "";
+
+    if (contentType.includes("application/x-www-form-urlencoded") || contentType.includes("multipart/form-data")) {
+      const formData = await req.formData();
+      platform_order_id = (formData.get('platform_order_id') as string) || "";
+      status = (formData.get('status') as string) || "";
+      total_order_value = (formData.get('total_order_value') as string) || "";
+      random_nr = (formData.get('random_nr') as string) || "";
+      signature = (formData.get('signature') as string) || "";
+      email = (formData.get('email') as string) || "";
+      buyer_name = (formData.get('buyer_name') as string) || "";
+    } else {
+      // Fallback for application/json or other types
+      const body = await req.json().catch(() => ({}));
+      platform_order_id = body.platform_order_id || "";
+      status = body.status || "";
+      total_order_value = body.total_order_value || "";
+      random_nr = body.random_nr || "";
+      signature = body.signature || "";
+      email = body.email || "";
+      buyer_name = body.buyer_name || "";
+    }
 
     // 1. Signature Verification
     if (!SHOPIER_API_SECRET) {
