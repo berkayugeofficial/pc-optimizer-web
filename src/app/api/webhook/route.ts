@@ -70,10 +70,10 @@ export async function POST(req: Request) {
         const decodedJSON = Buffer.from(body.res, 'base64').toString('utf8');
         const orderData = JSON.parse(decodedJSON);
         
-        platform_order_id = orderData.platform_order_id || orderData.order_id || "";
-        status = orderData.status || "";
+        platform_order_id = orderData.orderid || orderData.platform_order_id || orderData.order_id || "";
+        status = "success"; // Legacy OSB is only triggered on successful payment
         email = orderData.email || "";
-        buyer_name = orderData.buyer_name || orderData.buyer_surname || "";
+        buyer_name = orderData.buyername || orderData.buyer_name || orderData.buyer_surname || "";
       } else {
         console.error("Webhook Legacy: Invalid hash!");
         return new Response("Invalid signature", { status: 400 });
