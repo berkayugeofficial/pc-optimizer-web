@@ -1,5 +1,76 @@
 export const blogPosts = [
   {
+    slug: 'windows-11-hizlandirma-rehberi-2026',
+    title: 'Windows 11 Hızlandırma Rehberi (2026) | Performans Artırma',
+    date: '2026-06-30',
+    excerpt: 'Windows 11 kullanırken kasma, yavaşlık veya oyunlarda FPS sorunu mu yaşıyorsunuz? 2026 yılının en güncel Windows 11 hızlandırma yöntemlerini derledik.',
+    content: `
+# Windows 11 Hızlandırma Rehberi (2026)
+
+Windows 11, modern tasarımıyla göz kamaştırsa da arka planda çalışan animasyonlar, telemetri (veri toplama) hizmetleri ve gereksiz uygulamalar yüzünden eski veya orta seviye bilgisayarlarda kasmaya neden olabilir. 
+
+Bu yazımızda, Windows 11 bilgisayarınızı maksimum hıza ulaştırmanızı sağlayacak en güncel optimizasyon adımlarını paylaşıyoruz:
+
+## 1. Animasyonları ve Görsel Efektleri Kapatın
+Windows 11'in pencereleri açıp kapatırken veya menüler arasında gezinirken gösterdiği animasyonlar ekran kartınıza ve işlemcinize ek yük bindirir.
+- **Ayarlar > Erişilebilirlik > Görsel Efektler** bölümüne gidin.
+- **Animasyon efektleri** ve **Saydamlık efektleri** seçeneklerini kapatın.
+
+## 2. Telemetri ve Veri Toplamayı Kapatın
+Microsoft, sistem analizi için arka planda sürekli veri toplar ve bunları sunucularına gönderir. Bu işlem hem internet bant genişliğinizi hem de sistem kaynaklarınızı tüketir.
+- **Ayarlar > Gizlilik ve Güvenlik > Teşhis ve Geri Bildirim** yolunu izleyin.
+- **İsteğe bağlı teşhis verilerini gönder** seçeneğini devre dışı bırakın.
+
+## 3. Depolama Algısı (Storage Sense) Aktif Edin
+Windows'un sisteminizi yavaşlatan gereksiz geçici dosyaları, sistem artıklarını ve çöp kutusunu otomatik temizlemesini sağlayabilirsiniz.
+- **Ayarlar > Sistem > Depolama** bölümüne gidin.
+- **Depolama Algısı** özelliğini açık konuma getirin ve yapılandırın.
+
+## 4. Başlangıç Uygulamalarını Devre Dışı Bırakın
+Bilgisayarınız açılır açılmaz arka planda çalışmaya başlayan Spotify, Steam, Discord gibi programlar RAM ve işlemci gücünü sömürür.
+- **Görev Yöneticisi'ni (Ctrl+Shift+Esc)** açın ve sol menüden **Başlangıç Uygulamaları** sekmesine gelin.
+- Kullanmadığınız tüm uygulamaları seçip sağ üstten **Devre Dışı Bırak** deyin.
+
+> ⚡ **Otomatik ve Derin Windows 11 Temizliği:** Tüm bu servisleri tek tek kapatmak yerine, Windows 11'in gizli telemetri sunucularını engelleyen, animasyonları optimize eden ve RAM'inizi tek tıkla boşaltan **PC Optimizer PRO** uygulamasını hemen indirebilirsiniz!
+`
+  },
+  {
+    slug: 'discord-fps-dususu-nasil-onlenir',
+    title: 'Discord FPS Düşüşü Nasıl Önlenir? | Donma Sorununa Çözüm',
+    date: '2026-06-30',
+    excerpt: 'Oyun oynarken arkada açık olan Discord\'un FPS\'inizi düşürdüğünü biliyor muydunuz? Donanım ivmesi kapatma ve Discord performans ayarları rehberi.',
+    content: `
+# Discord FPS Düşüşü Nasıl Önlenir? (2026 Güncel)
+
+Çoğu oyuncu oyun oynarken arkadaşlarıyla iletişim kurmak için arka planda Discord'u açık tutar. Ancak Discord, varsayılan ayarlarında ekran kartınızı ve işlemcinizi yoğun şekilde kullanan bir uygulamadır. Bu da özellikle rekabetçi oyunlarda (CS2, Valorant vb.) ani FPS düşüşlerine (FPS drop) yol açar.
+
+Discord'un oyun performansınızı etkilemesini önlemek için şu ayarları mutlaka yapın:
+
+## 1. Donanım İvmesini (Hardware Acceleration) Kapatın
+Discord, arayüzü daha akıcı göstermek için ekran kartınızı (GPU) kullanır. Oyun oynarken bu durum ekran kartınızın oyuna tam güç vermesini engeller.
+- Discord **Kullanıcı Ayarları'na** (Sol alttaki çark simgesi) girin.
+- Sol menüden **Gelişmiş** sekmesine tıklayın.
+- **Donanım İvmesi** seçeneğini bulun ve **kapatın**. Discord'u yeniden başlatın.
+
+## 2. Gelişmiş Ses İşleme ve Gürültü Engellemeyi Düzenleyin
+Krisp gürültü engelleme sistemi çok başarılı olsa da eski işlemcilerde (CPU) aşırı yük yaratabilir.
+- **Ses ve Görüntü** ayarlarına gidin.
+- **Yankı Engelleme** ve **Gürültü Azaltma** özelliklerini kapatmayı deneyin (Eğer bilgisayarınız çok kasıyorsa).
+
+## 3. Discord Arayüzünü (Overlay) Devre Dışı Bırakın
+Oyun içindeyken kimin konuştuğunu gösteren Discord arayüzü, oyun grafik motoruyla çakışarak mikro takılmalara (stuttering) ve FPS düşüşüne sebep olur.
+- Ayarlar > **Oyun Arayüzü** sekmesine gidin.
+- **Oyun içi arayüzü etkinleştir** seçeneğini **kapatın**.
+
+## 4. Kullanıcı Arayüzü Animasyonlarını Sınırlandırın
+Discord'daki GIF emojiler, hareketli profil resimleri ve efektler arka planda RAM tüketmeye devam eder.
+- Ayarlar > **Görünüm** sekmesine gidin.
+- **Çıkartmaların, Emojilerin ve GIF'lerin oynatılmasını sınırlandırın** seçeneğini aktif edin.
+
+> 🏆 **PC Optimizer PRO İpucu:** Discord donanım ivmesini kapattıktan sonra, bilgisayarınızdaki işlemci önceliğini tamamen oyuna odaklamak için **PC Optimizer PRO** uygulamasındaki "CPU Öncelik Kilidi" özelliğini kullanabilirsiniz. Böylece arkada ne çalışırsa çalışsın oyunlarınız 0 gecikmeyle çalışacaktır!
+`
+  },
+  {
     slug: 'oyunlarda-fps-nasil-artirilir',
     title: 'Oyunlarda FPS Nasıl Artırılır? Detaylı Rehber 2026',
     date: '2026-06-28',
